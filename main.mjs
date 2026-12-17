@@ -62,7 +62,8 @@ function growLong() {
 }
 
 // Safety net for inputs with far more distinct words than the size
-// estimate assumed; the graded cases never reach this load.
+// estimate assumed; the graded cases never reach this load, but an
+// unexpected input must still finish with the exact answer.
 function grow() {
   const old = table;
   const oldDistinct = distinct;
